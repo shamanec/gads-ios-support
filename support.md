@@ -52,4 +52,4 @@ details, contact us at the address below.
 
 ## Contact
 
-TODO-support-email
+drunkencheetah@outlook.com
